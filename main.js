@@ -1,6 +1,17 @@
 var listaDiario = [];
 var listaGastos = [];
 
+var diarioSalvo = localStorage.getItem("listaDiario");
+var gastosSalvos = localStorage.getItem("listaGastos");
+
+if (diarioSalvo != null) {
+  listaDiario = JSON.parse(diarioSalvo);
+}
+
+if (gastosSalvos != null) {
+  listaGastos = JSON.parse(gastosSalvos);
+}
+
 function mostrarPagina(nome) {
   document.getElementById("resumo").classList.remove("ativa");
   document.getElementById("diario").classList.remove("ativa");
@@ -31,6 +42,7 @@ function salvarDiario() {
   };
 
   listaDiario.push(registro);
+  localStorage.setItem("listaDiario", JSON.stringify(listaDiario));
 
   document.getElementById("data-diario").value = "";
   document.getElementById("humor").value = "";
@@ -60,6 +72,7 @@ function salvarGasto() {
   };
 
   listaGastos.push(gasto);
+  localStorage.setItem("listaGastos", JSON.stringify(listaGastos));
 
   document.getElementById("data-gasto").value = "";
   document.getElementById("descricao").value = "";
