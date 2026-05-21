@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consciência Emocional e Financeira</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Consciência Emocional e Financeira</h1>
+    <p>Registre seu dia e suas compras para entender seus hábitos</p>
+  </header>
+
+  <nav>
+    <button id="botao-resumo" class="ativo" onclick="mostrarPagina('resumo')">Resumo</button>
+    <button id="botao-diario" onclick="mostrarPagina('diario')">Diário</button>
+    <button id="botao-gastos" onclick="mostrarPagina('gastos')">Gastos</button>
+  </nav>
+
+  <section id="resumo" class="pagina ativa">
+    <div class="caixa">
+      <h2>Visão Geral</h2>
+
+      <div class="row">
+        <div class="col-6">
+          <div class="resumo">
+            <h3>Total gasto</h3>
+            <p>R$ 0,00</p>
+          </div>
+        </div>
+
+        <div class="col-6">
+          <div class="resumo">
+            <h3>Compra impulsiva</h3>
+            <p>R$ 0,00</p>
+          </div>
+        </div>
+
+        <div class="col-6">
+          <div class="resumo">
+            <h3>Dias no diário</h3>
+            <p>0</p>
+          </div>
+        </div>
+
+        <div class="col-6">
+          <div class="resumo">
+            <h3>Humor mais comum</h3>
+            <p>-</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="diario" class="pagina">
+    <div class="caixa">
+      <h2>Novo Registro do Dia</h2>
+
+      <label>Data</label>
+      <input type="date" id="data-diario">
+
+      <label>Como você está se sentindo?</label>
+      <select id="humor">
+        <option value="">Selecione</option>
+        <option value="Feliz">Feliz</option>
+        <option value="Calmo">Calmo</option>
+        <option value="Triste">Triste</option>
+        <option value="Irritado">Irritado</option>
+        <option value="Ansioso">Ansioso</option>
+      </select>
+
+      <label>Como foi seu dia?</label>
+      <textarea id="texto-diario" placeholder="Escreva sobre o seu dia"></textarea>
+
+      <button class="salvar" onclick="salvarDiario()">Salvar</button>
+      <p id="mensagem-diario" class="mensagem"></p>
+    </div>
+  </section>
+
+  <section id="gastos" class="pagina">
+    <div class="caixa">
+      <h2>Registrar Compra</h2>
+
+      <label>Data</label>
+      <input type="date" id="data-gasto">
+
+      <label>O que você comprou?</label>
+      <input type="text" id="descricao" placeholder="Ex: Tênis, delivery, assinatura">
+
+      <label>Valor (R$)</label>
+      <input type="number" id="valor" placeholder="0.00" min="0" step="0.01">
+
+      <label>Categoria</label>
+      <select id="categoria">
+        <option value="">Selecione</option>
+        <option value="Alimentação">Alimentação</option>
+        <option value="Roupas">Roupas</option>
+        <option value="Lazer">Lazer</option>
+        <option value="Transporte">Transporte</option>
+        <option value="Outros">Outros</option>
+      </select>
+
+      <label>Foi uma compra planejada ou impulsiva?</label>
+      <select id="impulsivo">
+        <option value="Planejada">Planejada</option>
+        <option value="Impulsiva">Impulsiva</option>
+      </select>
+
+      <button class="salvar" onclick="salvarGasto()">Salvar</button>
+      <p id="mensagem-gasto" class="mensagem"></p>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>

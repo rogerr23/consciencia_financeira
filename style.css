@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  background-color: #9a9387;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: #3e593e;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+header p {
+  margin-top: 5px;
+}
+
+nav {
+  background-color: #4a6b4a;
+  text-align: center;
+  padding: 10px;
+}
+
+nav button {
+  background-color: white;
+  color: #4a6b4a;
+  border: 0;
+  padding: 8px 18px;
+  margin: 3px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+nav button.ativo {
+  background-color: #84943c;
+  color: white;
+}
+
+.pagina {
+  display: none;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.ativa {
+  display: block;
+}
+
+.caixa {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px #999;
+}
+
+.caixa h2 {
+  color: #4a6b4a;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  color: #555;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+textarea {
+  height: 90px;
+}
+
+.salvar {
+  background-color: #5c7a5c;
+  color: white;
+  border: 0;
+  padding: 10px 22px;
+  border-radius: 6px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.salvar:hover {
+  background-color: #4a6b4a;
+}
+
+.resumo {
+  background-color: white;
+  text-align: center;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px #bbb;
+}
+
+.resumo h3 {
+  color: #777;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.resumo p {
+  color: #4a6b4a;
+  font-size: 26px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.mensagem {
+  color: #4a6b4a;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+h5 {
+  color: #555;
+}
